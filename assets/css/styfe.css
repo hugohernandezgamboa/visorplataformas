@@ -1,0 +1,98 @@
+/* 
+STyFE Institutional Styling
+---------------------------
+Colores Oficiales:
+- Vino: #9F2241
+- Verde: #235B4E
+- Dorado: #BC955C
+- Beige: #DDC9A3
+- Gris: #98989A
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+/* Contenedor Principal */
+.stApp {
+    background-color: #FFFFFF;
+    font-family: 'Roboto', sans-serif;
+    color: #333333;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background-color: #F5F5F5;
+    border-right: 1px solid #DDC9A3;
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #9F2241;
+    font-weight: 700;
+}
+
+/* Encabezados */
+h1, h2, h3 {
+    color: #235B4E;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Botones */
+div.stButton > button:first-child {
+    background-color: #9F2241;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 0.5rem 1rem;
+    font-weight: bold;
+}
+
+div.stButton > button:first-child:hover {
+    background-color: #691C32;
+    color: #DDC9A3;
+}
+
+/* File uploader */
+[data-testid="stFileUploader"] section {
+    background-color: #FAFAFA;
+    border: 1px dashed #BC955C;
+}
+
+/* Métricas */
+[data-testid="stMetricValue"] {
+    color: #9F2241;
+    font-weight: bold;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #6F7271;
+}
+
+/* Expander */
+.streamlit-expanderHeader {
+    background-color: #FFFFFF;
+    color: #235B4E;
+    border: 1px solid #DDC9A3;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+/* Iframe mapas */
+iframe {
+    border: 1px solid #DDC9A3;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Panel flotante */
+.floating-panel {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 5px solid #9F2241;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    z-index: 9999;
+    max-width: 300px;
+}

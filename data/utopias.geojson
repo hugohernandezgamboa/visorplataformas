@@ -1,0 +1,20 @@
+{
+"type": "FeatureCollection",
+"name": "utopias",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "IZTAPALAPA": "Utopía Ixtapalcalli", "DIRECCION": "Ermita 1385, San Pablo, Iztapalapa, 09000 Ciudad de México, CDMX", "Latitude": 19.3612116, "Longitude": -99.1263047 }, "geometry": { "type": "Point", "coordinates": [ -99.1263047, 19.3612116 ] } },
+{ "type": "Feature", "properties": { "IZTAPALAPA": "Barco Utopía", "DIRECCION": "Parque Lineal Periférico Oriente Esquina con Av. Luis Mendez, Eje 6 Sur, U.H. Vicente Guerrero, Iztapalapa, 09200 Ciudad de México, CDMX", "Latitude": 19.3648462, "Longitude": -99.0566035 }, "geometry": { "type": "Point", "coordinates": [ -99.0566035, 19.3648462 ] } },
+{ "type": "Feature", "properties": { "IZTAPALAPA": "Utopía Libertad", "DIRECCION": "Río Nilo, Lomas de San Lorenzo, Iztapalapa, 09780 Ciudad de México, CDMX", "Latitude": 19.3265466, "Longitude": -99.0681652 }, "geometry": { "type": "Point", "coordinates": [ -99.0681652, 19.3265466 ] } },
+{ "type": "Feature", "properties": { "IZTAPALAPA": "Utopía Cuauhtlicalli", "DIRECCION": "C. Alfonso Toro 1856, Escuadrón 201, Iztapalapa, 09060 Ciudad de México, CDMX", "Latitude": 19.36673, "Longitude": -99.1097449 }, "geometry": { "type": "Point", "coordinates": [ -99.1097449, 19.36673 ] } },
+{ "type": "Feature", "properties": { "IZTAPALAPA": "Utopía Meyehualco", "DIRECCION": "Santa Cruz Meyehualco, Iztapalapa, 09290 Ciudad de México, CDMX", "Latitude": 19.3432804, "Longitude": -99.040741 }, "geometry": { "type": "Point", "coordinates": [ -99.040741, 19.3432804 ] } },
+{ "type": "Feature", "properties": { "IZTAPALAPA": "Utopía Quetzalcóatl", "DIRECCION": "Manuel Cañas 2864, Desarrollo Urbano Quetzalcóatl, Iztapalapa, 09700 Ciudad de México, CDMX", "Latitude": 19.3245114, "Longitude": -99.0450655 }, "geometry": { "type": "Point", "coordinates": [ -99.0450655, 19.3245114 ] } },
+{ "type": "Feature", "properties": { "IZTAPALAPA": "Utopía Tecoloxtitlan", "DIRECCION": "San Sebastián Tecoloxtitla, Iztapalapa, 09520 Ciudad de México, CDMX", "Latitude": 19.3650016, "Longitude": -99.0135833 }, "geometry": { "type": "Point", "coordinates": [ -99.0135833, 19.3650016 ] } },
+{ "type": "Feature", "properties": { "IZTAPALAPA": "Utopía La Cascada", "DIRECCION": "Zona Urbana Ejidal Santa Martha Acatitla Nte., Iztapalapa, 09140 Ciudad de México, CDMX", "Latitude": 19.378828, "Longitude": -99.0170369 }, "geometry": { "type": "Point", "coordinates": [ -99.0170369, 19.378828 ] } },
+{ "type": "Feature", "properties": { "IZTAPALAPA": "Utopía Teotongo", "DIRECCION": "Doctor Fernando Villegas MZ112 LTSN, San Miguel Teotongo, Iztapalapa, 09630 Ciudad de México, CDMX", "Latitude": 19.3546117, "Longitude": -98.9925847 }, "geometry": { "type": "Point", "coordinates": [ -98.9925847, 19.3546117 ] } },
+{ "type": "Feature", "properties": { "IZTAPALAPA": "Utopía Olini", "DIRECCION": "Calz. Ignacio Zaragoza 1715, Ejército Constitucionalista I II y III, Iztapalapa, 09220 Ciudad de México, CDMX", "Latitude": 19.3887121, "Longitude": -99.042783 }, "geometry": { "type": "Point", "coordinates": [ -99.042783, 19.3887121 ] } },
+{ "type": "Feature", "properties": { "IZTAPALAPA": "Utopía Papalotl", "DIRECCION": "Datsun (3ER. Retorno, Reforma Económica 52, Reforma Política, Iztapalapa, 09730 Ciudad de México, CDMX", "Latitude": 19.3421689, "Longitude": -99.0321676 }, "geometry": { "type": "Point", "coordinates": [ -99.0321676, 19.3421689 ] } },
+{ "type": "Feature", "properties": { "IZTAPALAPA": "Utopía Tezontli", "DIRECCION": "San Antonio, Iztapalapa, 09900 Ciudad de México, CDMX", "Latitude": 19.305361, "Longitude": -99.0723139 }, "geometry": { "type": "Point", "coordinates": [ -99.0723139, 19.305361 ] } },
+{ "type": "Feature", "properties": { "IZTAPALAPA": "Utopía Atzintli", "DIRECCION": "Av Ermita Iztapalapa s/n Local 4 Xalapa, Xalpa, Iztapalapa, 09640 Ciudad de México, CDMX", "Latitude": 19.3477475, "Longitude": -99.0188485 }, "geometry": { "type": "Point", "coordinates": [ -99.0188485, 19.3477475 ] } }
+]
+}

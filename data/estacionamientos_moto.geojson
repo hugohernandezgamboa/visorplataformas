@@ -1,0 +1,19 @@
+{
+"type": "FeatureCollection",
+"name": "estacionamientos_moto",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "PLAZA_COME": "Galerías Coapa", "DIRECCION": "Calz. del Hueso 519, Coapa, Acoxpa, Tlalpan, 14300 Ciudad de México, CDMX", "Latitude": 19.3026292, "Longitude": -99.1233066 }, "geometry": { "type": "Point", "coordinates": [ -99.1233066, 19.3026292 ] } },
+{ "type": "Feature", "properties": { "PLAZA_COME": "Parque Las Antenas", "DIRECCION": "Granjas Valle de Guadalupe, Iztapalapa, 09910 Ciudad de México, CDMX", "Latitude": 19.3103994, "Longitude": -99.0783622 }, "geometry": { "type": "Point", "coordinates": [ -99.0783622, 19.3103994 ] } },
+{ "type": "Feature", "properties": { "PLAZA_COME": "Oasis Coyoacán", "DIRECCION": "Av. Universidad 1770, Romero de Terreros, Coyoacán, 04310 Ciudad de México, CDMX", "Latitude": 19.3455222, "Longitude": -99.180732 }, "geometry": { "type": "Point", "coordinates": [ -99.180732, 19.3455222 ] } },
+{ "type": "Feature", "properties": { "PLAZA_COME": "Plaza Central", "DIRECCION": "Canal Río Churubusco 1635, CEDA, Iztapalapa, 09040 Ciudad de México, CDMX", "Latitude": 19.3752568, "Longitude": -99.0960254 }, "geometry": { "type": "Point", "coordinates": [ -99.0960254, 19.3752568 ] } },
+{ "type": "Feature", "properties": { "PLAZA_COME": "Plaza Mundo E", "DIRECCION": "Nº 1007, Perif. Blvd. Manuel Ávila Camacho Manzana 003, Hab Jardines de Santa Monica, 54055 Tlalnepantla, Méx.", "Latitude": 19.5259738, "Longitude": -99.2281163 }, "geometry": { "type": "Point", "coordinates": [ -99.2281163, 19.5259738 ] } },
+{ "type": "Feature", "properties": { "PLAZA_COME": "Paseo Acoxpa", "DIRECCION": "Calzada Acoxpa 430 Cec. Fracc A, Vergel del Sur, 14340 Ciudad de México, CDMX", "Latitude": 19.297373, "Longitude": -99.1374514 }, "geometry": { "type": "Point", "coordinates": [ -99.1374514, 19.297373 ] } },
+{ "type": "Feature", "properties": { "PLAZA_COME": "Galerías Insurgentes", "DIRECCION": "Parroquia 194, Colonia del Valle, Benito Juárez, 03100 Ciudad de México, CDMX", "Latitude": 19.3712739, "Longitude": -99.1774246 }, "geometry": { "type": "Point", "coordinates": [ -99.1774246, 19.3712739 ] } },
+{ "type": "Feature", "properties": { "PLAZA_COME": "Perisur", "DIRECCION": "Anillo Periférico Sur 4690, Jardines del Pedregal de San Ángel, Coyoacán, 04530 Ciudad de México, CDMX", "Latitude": 19.3043779, "Longitude": -99.1896673 }, "geometry": { "type": "Point", "coordinates": [ -99.1896673, 19.3043779 ] } },
+{ "type": "Feature", "properties": { "PLAZA_COME": "Plaza Universidad", "DIRECCION": "Av. Universidad 1000, Sta Cruz Atoyac, Benito Juárez, 03310 Ciudad de México, CDMX", "Latitude": 19.3674876, "Longitude": -99.1660965 }, "geometry": { "type": "Point", "coordinates": [ -99.1660965, 19.3674876 ] } },
+{ "type": "Feature", "properties": { "PLAZA_COME": "Plaza Loreto", "DIRECCION": "rio magdalena 90, Tizapán San Ángel, San Ángel, Álvaro Obregón, 01090 Ciudad de México, CDMX", "Latitude": 19.3380678, "Longitude": -99.1942101 }, "geometry": { "type": "Point", "coordinates": [ -99.1942101, 19.3380678 ] } },
+{ "type": "Feature", "properties": { "PLAZA_COME": "Plaza Carso", "DIRECCION": "C. Lago Zurich 245, Amp Granada, Miguel Hidalgo, 11529 Ciudad de México, CDMX", "Latitude": 19.4412482, "Longitude": -99.204097 }, "geometry": { "type": "Point", "coordinates": [ -99.204097, 19.4412482 ] } },
+{ "type": "Feature", "properties": { "PLAZA_COME": "Portal San Ángel", "DIRECCION": "Av. Revolución 1267, Los Alpes, Álvaro Obregón, 01040 Ciudad de México, CDMX", "Latitude": 19.3608799, "Longitude": -99.1895912 }, "geometry": { "type": "Point", "coordinates": [ -99.1895912, 19.3608799 ] } }
+]
+}

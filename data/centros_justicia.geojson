@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "centros_justicia",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "NOMBRE": "Centro de Justicia para las Mujeres Azcapotzalco", "DIRECCIÓN": "Avenida San Pablo Xalpa número. 396, Colonia San Martin Xochinahuac, Alcaldía Azcapotzalco, C.P. 02125", "Latitude": 19.5009774, "Longitude": -99.1844516 }, "geometry": { "type": "Point", "coordinates": [ -99.1844516, 19.5009774 ] } },
+{ "type": "Feature", "properties": { "NOMBRE": "Centro de Justicia para las Mujeres Iztapalapa", "DIRECCIÓN": "Avenida 20 de Noviembre número. 29, Manzana 227, Colonia Ixtlahuacán, alcaldía de Iztapalapa, C.P. 09690", "Latitude": 19.3433577, "Longitude": -98.9979872 }, "geometry": { "type": "Point", "coordinates": [ -98.9979872, 19.3433577 ] } },
+{ "type": "Feature", "properties": { "NOMBRE": "Centro de Justicia para las Mujeres Tlalpan", "DIRECCIÓN": "Calle Manuel Constanzo número 43 manzana 63 lote 10 Colonia Miguel Hidalgo, Alcaldía Tlalpan C.P. 14250", "Latitude": 19.2811638, "Longitude": -99.2023662 }, "geometry": { "type": "Point", "coordinates": [ -99.2023662, 19.2811638 ] } },
+{ "type": "Feature", "properties": { "NOMBRE": "Centro de Justicia para las Mujeres Magadalena Contreras", "DIRECCIÓN": "Centro de Justicia para las Mujeres (CJM), sede Magdalena Contreras, ubicado en la calle Soledad, sin número, colonia Pueblo San Bernabé Ocotepec, alcaldía Magdalena Contreras, Código Postal 10926", "Latitude": 19.30468, "Longitude": -99.24148 }, "geometry": { "type": "Point", "coordinates": [ -99.24148, 19.30468 ] } }
+]
+}
